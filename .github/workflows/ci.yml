@@ -27,7 +27,7 @@ jobs:
       - name: Reject private or generated files in checkout
         run: python3 scripts/audit-source.py --clean-checkout
       # The Xcode runner image does not put Go on PATH.
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: engine/go.mod
           cache: false
